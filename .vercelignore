@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.github
+.env*
+!.env.example
+output
+tmp
+function-capture
+*.zip
+*.rar
+*.7z
+docs/presentations
